@@ -18,3 +18,4 @@ TRACK 01 MD5: AEFB1DCD1281DAA1B76994E40625A841
 
 **Description:**
 
+Widescreen patch enabled.
