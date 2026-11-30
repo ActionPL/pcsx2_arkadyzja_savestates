@@ -1,8 +1,0 @@
-gametitle=Pro Evolution Soccer 2008 (Europe) [SLES-54913]
-
-[Widescreen 16:9]
-gsaspectratio=16:9
-comment=Widescreen hack
-
-patch=1,EE,003B61A0,word,3FAAAAAB // increases horizontal axis / FOV
-patch=1,EE,0012A64C,word,3C053FAB // render fix
