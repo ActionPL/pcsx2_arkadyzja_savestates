@@ -18,4 +18,4 @@ ISO MD5: 306ddae11236675f2866a2d6761cd494
 
 **Description:**
 
-Everything unlocked. 
+Various cheats and samples character for custom character cards in memcard slot 1.

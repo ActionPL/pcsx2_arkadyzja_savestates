@@ -1,0 +1,134 @@
+gametitle=Super Dragon Ball Z NTSC-U [SLUS-21442]
+
+//Force Wishes
+patch=1,EE,20382DEC,extended,A0E00000
+
+//Unlock Characters
+patch=1,EE,205E6B30,extended,00003FF0
+
+//Infinite Dragon Balls by Grognougnou
+//Card 1
+patch=1,EE,205E7BAC,extended,00007F01
+//Card 2
+patch=1,EE,205E7C50,extended,00007F01
+//Card 3
+patch=1,EE,205E7CF4,extended,00007F01
+//Card 4
+patch=1,EE,205E7D98,extended,00007F01
+//Card 5
+patch=1,EE,205E7E3C,extended,00007F01
+//Card 6
+patch=1,EE,205E7EE0,extended,00007F01
+//Card 7
+patch=1,EE,205E7F84,extended,00007F01
+//Card 8
+patch=1,EE,205E8028,extended,00007F01
+//Card 9
+patch=1,EE,205E80CC,extended,00007F01
+//Card 10
+patch=1,EE,205E8170,extended,00007F01
+//Card 11
+patch=1,EE,205E8214,extended,00007F01
+//Card 12
+patch=1,EE,205E82B8,extended,00007F01
+//Card 13
+patch=1,EE,205E835C,extended,00007F01
+//Card 14
+patch=1,EE,205E8400,extended,00007F01
+//Card 15
+patch=1,EE,205E84A4,extended,00007F01
+//Card 16
+patch=1,EE,205E8548,extended,00007F01
+//Card 17
+patch=1,EE,205E85EC,extended,00007F01
+//Card 18
+patch=1,EE,205E8690,extended,00007F01
+//Card 19
+patch=1,EE,205E8734,extended,00007F01
+//Card 20
+patch=1,EE,205E87D8,extended,00007F01
+//Card 21
+patch=1,EE,205E887C,extended,00007F01
+//Card 22
+patch=1,EE,205E8920,extended,00007F01
+//Card 23
+patch=1,EE,205E89C4,extended,00007F01
+//Card 24
+patch=1,EE,205E8A68,extended,00007F01
+//Card 25
+patch=1,EE,205E8B0C,extended,00007F01
+//Card 26
+patch=1,EE,205E8BB0,extended,00007F01
+//Card 27
+patch=1,EE,205E8C54,extended,00007F01
+//Card 28
+patch=1,EE,205E8CF8,extended,00007F01
+//Card 29
+patch=1,EE,205E8D9C,extended,00007F01
+//Card 30
+patch=1,EE,205E8E40,extended,00007F01
+
+//Max EXP
+//Card 1
+patch=1,EE,005E7BFF,extended,00000006
+//Card 2
+patch=1,EE,005E7CA3,extended,00000006
+//Card 3
+patch=1,EE,005E7D47,extended,00000006
+//Card 4
+patch=1,EE,005E7DEB,extended,00000006
+//Card 5
+patch=1,EE,005E7E8F,extended,00000006
+//Card 6
+patch=1,EE,005E7F33,extended,00000006
+//Card 7
+patch=1,EE,005E7FD7,extended,00000006
+//Card 8
+patch=1,EE,005E807B,extended,00000006
+//Card 9
+patch=1,EE,005E811F,extended,00000006
+//Card 10
+patch=1,EE,005E81C3,extended,00000006
+//Card 11
+patch=1,EE,005E8267,extended,00000006
+//Card 12
+patch=1,EE,005E830B,extended,00000006
+//Card 13
+patch=1,EE,005E83AF,extended,00000006
+//Card 14
+patch=1,EE,005E8453,extended,00000006
+//Card 15
+patch=1,EE,005E84F7,extended,00000006
+//Card 16
+patch=1,EE,005E859B,extended,00000006
+//Card 17
+patch=1,EE,005E863F,extended,00000006
+//Card 18
+patch=1,EE,005E86E3,extended,00000006
+//Card 19
+patch=1,EE,005E8787,extended,00000006
+//Card 20
+patch=1,EE,005E882B,extended,00000006
+//Card 21
+patch=1,EE,005E88CF,extended,00000006
+//Card 22
+patch=1,EE,005E8973,extended,00000006
+//Card 23
+patch=1,EE,005E8A17,extended,00000006
+//Card 24
+patch=1,EE,005E8ABB,extended,00000006
+//Card 25
+patch=1,EE,005E8B5F,extended,00000006
+//Card 26
+patch=1,EE,005E8C03,extended,00000006
+//Card 27
+patch=1,EE,005E8CA7,extended,00000006
+//Card 28
+patch=1,EE,005E8D4B,extended,00000006
+//Card 29
+patch=1,EE,005E8DEF,extended,00000006
+//Card 30
+patch=1,EE,005E8E93,extended,00000006
+
+//No Interlacing PCSX2 nightly (needs adjusting)
+patch=1,EE,20104C6A,extended,C4B4AC60
