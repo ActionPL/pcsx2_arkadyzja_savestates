@@ -44498,6 +44498,8 @@ SLPS-20195:
   region: "NTSC-J"
   gameFixes:
     - FullVU0SyncHack # Fixes SPS.
+  gsHWFixes:
+    deinterlace: 1
 SLPS-20196:
   name: "Akagawa Jirou - Tsuki no Hikari - Shizumeru Kane no Satsujin"
   region: "NTSC-J"
