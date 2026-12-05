@@ -1,0 +1,54 @@
+gametitle=World Fantasista (Japan) [SLPS-20195] [3AE0FD7B]
+
+[Disable distance blur]
+author=Action
+description=Bypass the depth-tested half-resolution blur pass. 
+patch=1,EE,00165454,word,00000000
+
+[Stable stamina gauges]
+author=Action
+description=Disable the original stamina-fill opacity pulse.
+
+patch=0,EE,0018372C,word,30420000
+patch=0,EE,00183814,word,30420000
+patch=0,EE,00183958,word,30A20000
+
+[Progressive scan]
+author=Action
+description=480p output and stable field parity. Requires a full game reboot. Set Deinterlacing to Automatic or Off. Not runtime-verified.
+
+patch=0,EE,00102840,word,2E6800F1
+patch=0,EE,00102844,word,01134804
+patch=0,EE,00102848,word,240A01E0
+patch=0,EE,0010284C,word,01495023
+patch=0,EE,00102850,word,000A5043
+patch=0,EE,00102854,word,254A0023
+patch=0,EE,00102858,word,01125804
+patch=0,EE,0010285C,word,014B5021
+patch=0,EE,00102860,word,314A07FF
+patch=0,EE,00102864,word,000A5338
+patch=0,EE,00102868,word,240203B8
+patch=0,EE,0010286C,word,00501023
+patch=0,EE,00102870,word,00145840
+patch=0,EE,00102874,word,004B1021
+patch=0,EE,00102878,word,30420FFF
+patch=0,EE,0010287C,word,004A1025
+patch=0,EE,00102880,word,3C0A0080
+patch=0,EE,00102884,word,004A1025
+patch=0,EE,00102888,word,000856C0
+patch=0,EE,0010288C,word,004A1025
+patch=0,EE,00102890,word,00105040
+patch=0,EE,00102894,word,254AFFFF
+patch=0,EE,00102898,word,314A0FFF
+patch=0,EE,0010289C,word,000A503C
+patch=0,EE,001028A0,word,004A1025
+patch=0,EE,001028A4,word,2529FFFF
+patch=0,EE,001028A8,word,312907FF
+patch=0,EE,001028AC,word,00094B3C
+patch=0,EE,001028B0,word,00491025
+patch=0,EE,001028B4,word,08040A78
+patch=0,EE,001028B8,word,FE220018
+patch=0,EE,00127634,word,24070001
+patch=0,EE,0012763C,word,24050000
+patch=0,EE,00127644,word,24060050
+patch=0,EE,00139D20,word,24020000
