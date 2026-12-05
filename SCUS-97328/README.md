@@ -4,7 +4,7 @@ Gran Turismo 4 (USA) (v2.00)
 
 **Game ID:**
 
-SCUS-90682
+SCUS-97328
 
 **Game format:**
 
@@ -18,4 +18,4 @@ ISO MD5: 6e03af5873c30e418021553a8832ca42
 
 **Description:**
 
-Progressive scan: on
+Everything unlocked. Progressive scan: on
