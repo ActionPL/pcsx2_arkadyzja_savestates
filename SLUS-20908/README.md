@@ -18,3 +18,4 @@ TRACK 01 MD5: C9784BEB31FABBECA91FD87D88871822
 
 **Description:**
 
+Everything unlocked, progressive scan enabled.
