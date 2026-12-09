@@ -1,7 +1,2 @@
-gametitle=SSX Tricky (USA) [SLUS-20326] [8E7CFF62]
-comment=Opaque base pass for the terrain lightmap material; preserves the second pass and HUD blending.
-// Tested with Arkadyzja LRPS2 2e8408afd. Workaround, not a GS renderer repair.
-// Original: 001E9234 = 24020003 (addiu v0,zero,3).
-// New:      001E9234 = 24020000 (addiu v0,zero,0).
-// OpenGL + Full blending is needed for the better lighting result.
+gametitle=SSX Tricky (USA)
 patch=1,EE,001E9234,word,24020000
