@@ -51524,10 +51524,7 @@ SLUS-20326:
   roundModes:
     eeRoundMode: 0 # Fixes riders vanish into the floor.
   gsHWFixes:
-        recommendedBlendingLevel: 4 # Fixes missing lighting and makes snow not look like snow sludge.
-        textureInsideRT: 1 # Fixes rainbow effect in the pause menu before a jump.
-        halfPixelOffset: 2 # Fixes depth lines.
-        nativeScaling: 1 # Fixes post processing
+    recommendedBlendingLevel: 4 # Fixes missing lighting and makes snow not look like snow sludge.
 SLUS-20327:
   name: "Aggressive Inline"
   region: "NTSC-U"
