@@ -18,3 +18,4 @@ TRACK 01 MD5: 298AD8520C82F4EDBAACB3194BC46D5C
 
 **Description:**
 
+Everything unlocked, starts at main menu. Widescreen enabled.
