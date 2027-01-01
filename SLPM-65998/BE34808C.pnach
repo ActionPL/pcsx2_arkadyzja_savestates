@@ -8,3 +8,85 @@ patch=1,EE,01942819,extended,00000001
 
 //Map Buttons to English Style
 patch=1,EE,01942818,extended,00000001
+
+// Vampire Darkstalkers Collection - SLPM-65998 / BE34808C
+// Render fixes for the EE program. Apply only when the original instructions are present.
+// Final blit based on the No Bilinear Filter + UV Fix by Immersion95.
+// Preserve the menu filter, align CPS-2 layers, and skip transparent tiles.
+
+// Skip empty tile transfers. Restore normal DMA for occupied tiles.
+patch=1,EE,E0140074,extended,001BC100
+patch=1,EE,20153F50,extended,3C01001C
+patch=1,EE,20153F54,extended,34216700
+patch=1,EE,20153F58,extended,10A10009
+patch=1,EE,20153F5C,extended,24820080
+patch=1,EE,20153F60,extended,3C015100
+patch=1,EE,20153F64,extended,34210006
+patch=1,EE,20153F68,extended,AC81000C
+patch=1,EE,20153F6C,extended,3C011000
+patch=1,EE,20153F70,extended,34210006
+patch=1,EE,20153F74,extended,FC810000
+patch=1,EE,20153F78,extended,03E00008
+patch=1,EE,20153F7C,extended,AC850074
+patch=1,EE,20153F80,extended,3C012000
+patch=1,EE,20153F84,extended,AC810000
+patch=1,EE,20153F88,extended,24810100
+patch=1,EE,20153F8C,extended,AC810004
+patch=1,EE,20153F90,extended,03E00008
+patch=1,EE,20153F94,extended,FC800008
+patch=1,EE,201BC104,extended,00000000
+patch=1,EE,201BC100,extended,08054FD4
+
+// Align the final image during gameplay and preserve the original collection menu.
+patch=1,EE,E0100060,extended,00147770
+patch=1,EE,20147230,extended,ACA00264
+patch=1,EE,201477D4,extended,00812023
+patch=1,EE,201477F0,extended,00812023
+patch=1,EE,20147874,extended,00011400
+patch=1,EE,2014787C,extended,00411025
+patch=1,EE,20153FA0,extended,3C01001C
+patch=1,EE,20153FA4,extended,8C212600
+patch=1,EE,20153FA8,extended,14200002
+patch=1,EE,20153FAC,extended,240B0000
+patch=1,EE,20153FB0,extended,240B0060
+patch=1,EE,20153FB4,extended,2C210001
+patch=1,EE,20153FB8,extended,000108C0
+patch=1,EE,20153FBC,extended,08051DDE
+patch=1,EE,20153FC0,extended,2489FFFF
+patch=1,EE,20147774,extended,00000000
+patch=1,EE,20147770,extended,08054FE8
+
+// CPS-2 program loads separately on cold boot. Align the 384 x 224 image.
+patch=1,EE,E003FD65,extended,001BCCA2
+patch=1,EE,201BCB1C,extended,24840000
+patch=1,EE,201BCB3C,extended,246C0000
+patch=1,EE,201BCCA0,extended,FD600130
+
+// Align sprites, flipped tiles and scrolling layers at both early and late load.
+patch=1,EE,E01A0008,extended,001BC730
+patch=1,EE,201BC280,extended,240D00FF
+patch=1,EE,201BC288,extended,240E01FF
+patch=1,EE,201BC28C,extended,240E0000
+patch=1,EE,201BC290,extended,240D0100
+patch=1,EE,201BC29C,extended,24030000
+patch=1,EE,201BC2A0,extended,240700FF
+patch=1,EE,201BC2A8,extended,240301FF
+patch=1,EE,201BC2AC,extended,24070100
+patch=1,EE,201BC42C,extended,246D000F
+patch=1,EE,201BC434,extended,2442000F
+patch=1,EE,201BC43C,extended,24020000
+patch=1,EE,201BC440,extended,246D0000
+patch=1,EE,201BC464,extended,250C000F
+patch=1,EE,201BC46C,extended,246E000F
+patch=1,EE,201BC470,extended,240E0000
+patch=1,EE,201BC474,extended,246C0000
+patch=1,EE,201BC608,extended,2469000F
+patch=1,EE,201BC610,extended,244A000F
+patch=1,EE,201BC614,extended,240A0000
+patch=1,EE,201BC618,extended,24490000
+patch=1,EE,201BC638,extended,2468000F
+patch=1,EE,201BC644,extended,2443000F
+patch=1,EE,201BC648,extended,24030000
+patch=1,EE,201BC64C,extended,24480000
+patch=1,EE,201BC724,extended,25330001
+patch=1,EE,201BC730,extended,24920001

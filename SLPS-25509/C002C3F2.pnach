@@ -1,0 +1,8 @@
+gametitle=Garou - Mark of the Wolves (SLPS-25509)
+comment=Restore character select and arena backgrounds on hardware renderers.
+// Change 0xEFFFFFFF to 0xEFFFFF00 for both vertices of the black rectangle.
+// Only touch the low byte when the high halfword matches the expected depth.
+patch=1,EE,E001EFFF,extended,012145FA
+patch=1,EE,012145F8,extended,00000000
+patch=1,EE,E001EFFF,extended,0121461A
+patch=1,EE,01214618,extended,00000000
