@@ -18,4 +18,4 @@ TRACK 01 MD5: EE28C029C40DED1ED40D95A53EB8B429
 
 **Description:**
 
-Everythinng unlocked, set 60FPS (R1+R2+L1+L2 on language select screen), Duel Mode highlighted.
+Everything unlocked, progressive scan: on, NTSC/60hz mode: on
